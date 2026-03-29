@@ -1,0 +1,7 @@
+tensorflow
+librosa
+scikit-learn
+joblib
+numpy
+sounddevice
+scipy
